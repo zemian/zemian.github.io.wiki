@@ -1,1 +1,1 @@
-Welcome to the zemian.github.io wiki!
+Visit my <a href="https://zemianblog.herokuapp.com/">technical blog</a>.
