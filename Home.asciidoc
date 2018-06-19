@@ -2,6 +2,6 @@
 
 https://zemianblog.herokuapp.com
 
-== Wiki Blog
+== My Wiki
 
 * link:HelloWorld[HelloWorld]
