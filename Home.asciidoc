@@ -4,4 +4,4 @@ https://zemianblog.herokuapp.com
 
 == Wiki Blog
 
-* link:HelloWorld
+* link:HelloWorld[HelloWorld]
