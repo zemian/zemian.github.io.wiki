@@ -1,7 +1,3 @@
 == Zemian Blog
 
-https://zemianblog.herokuapp.com
-
-== My Wiki
-
-* link:HelloWorld[HelloWorld]
+http://zemiandeng.com
