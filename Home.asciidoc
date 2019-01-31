@@ -1,2 +1,1 @@
-* GitTips[GitTips]
-* PostgreSQLTips[PostgreSQLTips]
+Use the Navigation Menu to find various notes and tips on software development.
