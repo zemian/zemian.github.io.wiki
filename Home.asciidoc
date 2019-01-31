@@ -1,2 +1,2 @@
-* GitTips
-* PostgreSQLTips
+* GitTips[GitTips]
+* PostgreSQLTips[PostgreSQLTips]
