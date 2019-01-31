@@ -16,6 +16,6 @@ Save this `start.bat` file in `postgresql-11.1-1-windows-x64-binaries` directory
 set SCRIPT_HOME=%~dp0
 %SCRIPT_HOME%\pgsql\bin\pg_ctl -D %SCRIPT_HOME%\pgdata -l %SCRIPT_HOME%\pgdata\server.log start
 
-@rem To stop the server, use CTRL+C or with this command
+@rem To stop the server, use this command
 @rem %SCRIPT_HOME%\pgsql\bin\pg_ctl -D %SCRIPT_HOME%\pgdata stop
 ----
