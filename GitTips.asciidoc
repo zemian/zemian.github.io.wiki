@@ -1,0 +1,26 @@
+== Git Config
+
+----
+[core]
+	# This settings seem to work best when using Cygwin in Windows
+	autocrlf = input
+
+[log]
+	# View commit dates in local time display
+	date = local
+
+[alias]
+	# Two letter alias for most used commands
+	ci = commit
+	st = status
+	br = branch
+	co = checkout
+		
+	# Alias for frequent used commands with options
+	lg1 = log --oneline -10
+	lgd = log --pretty='format:%h %ad %<(12,trunc)%an  %<(50,trunc)%s' --date=short -10
+[rebase]
+	useBuiltin = true
+[stash]
+	useBuiltin = true
+----
