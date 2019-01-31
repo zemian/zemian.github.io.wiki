@@ -6,7 +6,7 @@ mkdir pgdata
 pgsql/bin/pg_ctl -D pgdata init
 
 # Now we can start the server
-pgsql/bin/pg_ctl -D pgdata -l pgdata/server.log start
+pgsql/bin/pg_ctl -D pgdata start
 ----
 
 == Creating startup script for Windows (ZIP) package
