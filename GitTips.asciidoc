@@ -24,3 +24,9 @@
 [stash]
 	useBuiltin = true
 ----
+
+== How to Jump to first commit?
+
+```
+git checkout `git rev-list --max-parents=0 HEAD | tail -n 1`
+```
