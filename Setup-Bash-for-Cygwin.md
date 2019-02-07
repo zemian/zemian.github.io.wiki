@@ -31,3 +31,17 @@ open() {
 	explorer $(cygpath -wa $@)
 }
 ```
+
+## Bash Tips
+
+### How to print $PATH one line per entries
+```
+echo "${PATH//:/$'\n'}"
+sed 's/:/\n/g' <<< "$PATH"
+tr ':' '\n' <<< "$PATH"
+perl -pe 's/:/\n/g' <<<"$PATH"
+ruby -ne 'puts $_.split(":")' <<< "$PATH"
+python2 -c "import os; print os.environ['PATH'].replace(':', '\n')"
+python -c 'import sys; print "\n".join(sys.argv[1].split(":"))' "$PATH"
+```
+See https://askubuntu.com/questions/600018/how-to-display-the-paths-in-path-separately
