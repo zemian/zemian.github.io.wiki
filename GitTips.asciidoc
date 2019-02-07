@@ -30,3 +30,9 @@
 ```
 git checkout `git rev-list --max-parents=0 HEAD | tail -n 1`
 ```
+
+== How to reset a worktree after you modify the `.gitconfig`
+
+If you modify the `autocrlf` property after you cloned a repository. 
+You should reset your worktree by remove all files, then run `git reset --hard`
+
