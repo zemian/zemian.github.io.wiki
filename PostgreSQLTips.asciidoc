@@ -3,7 +3,7 @@
 ----
 cd postgresql-11.1-1-windows-x64-binaries
 mkdir pgdata
-pgsql/bin/pg_ctl -D pgdata init
+pgsql/bin/pg_ctl --encoding=UTF8 -D pgdata init
 
 # Now we can start the server
 pgsql/bin/pg_ctl -D pgdata start
